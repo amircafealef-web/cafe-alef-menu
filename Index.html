@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منوی کافه الف</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+            background: linear-gradient(135deg, #2c1810 0%, #4a2c1a 100%);
+            color: #d4a574;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #3d2416;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #5c3a24 0%, #4a2c1a 100%);
+            padding: 30px 20px;
+            text-align: center;
+            border-bottom: 3px solid #d4a574;
+            position: relative;
+        }
+        
+        .logo-container {
+            display: inline-block;
+            position: relative;
+        }
+        
+        .logo-badge {
+            width: 120px;
+            height: 120px;
+            background: linear-gradient(135deg, #d4a574 0%, #c49563 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 15px;
+            border: 4px solid #5c3a24;
+            box-shadow: 0 5px 20px rgba(212, 165, 116, 0.3);
+        }
+        
+        .logo-text {
+            font-size: 64px;
+            color: #3d2416;
+            font-weight: bold;
+        }
+        
+        .cafe-name {
+            font-size: 28px;
+            color: #d4a574;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+        
+        .cafe-subtitle {
+            font-size: 18px;
+            color: #b8925f;
+            margin-top: 5px;
+        }
+        
+        .instagram {
+            color: #d4a574;
+            font-size: 14px;
+            margin-top: 10px;
+            opacity: 0.8;
+        }
+        
+        .menu-title {
+            background: #d4a574;
+            color: #3d2416;
+            padding: 15px;
+            text-align: center;
+            font-size: 24px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+        
+        .menu-section {
+            padding: 25px;
+            border-bottom: 2px solid #5c3a24;
+        }
+        
+        .menu-section:last-child {
+            border-bottom: none;
+        }
+        
+        .section-title {
+            font-size: 22px;
+            color: #d4a574;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #5c3a24;
+            font-weight: 700;
+        }
+        
+        .menu-grid {
+            display: grid;
+            gap: 12px;
+        }
+        
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 15px;
+            background: rgba(92, 58, 36, 0.3);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+        
+        .menu-item:hover {
+            background: rgba(92, 58, 36, 0.5);
+            transform: translateX(-5px);
+        }
+        
+        .item-name {
+            color: #d4a574;
+            font-size: 16px;
+        }
+        
+        .item-price {
+            color: #c49563;
+            font-weight: 700;
+            font-size: 16px;
+        }
+        
+        .subsection {
+            margin-bottom: 25px;
+        }
+        
+        .subsection:last-child {
+            margin-bottom: 0;
+        }
+        
+        .subsection-title {
+            font-size: 18px;
+            color: #c49563;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+        
+        .decoration {
+            text-align: center;
+            padding: 20px;
+            opacity: 0.3;
+        }
+        
+        .coffee-icon {
+            font-size: 40px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo-container">
+                <div class="logo-badge">
+                    <div class="logo-text">☕</div>
+                </div>
+            </div>
+            <div class="cafe-name">کافه الف</div>
+            <div class="cafe-subtitle">CAFE ALEF</div>
+            <div class="instagram">📷 Coffe_alef_shop</div>
+        </div>
+        
+        <div class="menu-title">MENU</div>
+        
+        <div class="menu-section">
+            <div class="section-title">دم نوش</div>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <span class="item-name">چای سیاه</span>
+                    <span class="item-price">۴۵ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">زعفران</span>
+                    <span class="item-price">۷۵ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">هل دارچین جینگل</span>
+                    <span class="item-price">۵۵ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">چای ترش</span>
+                    <span class="item-price">۷۵ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">گل گاو زبان</span>
+                    <span class="item-price">۹۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">آرامش</span>
+                    <span class="item-price">۸۵ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">سرماخوردگی</span>
+                    <span class="item-price">۹۰ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">ممکن</span>
+                    <span class="item-price">۸۵ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">ترکیبی</span>
+                    <span class="item-price">۹۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">مراکشی</span>
+                    <span class="item-price">۱۱۰ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">خوارش</span>
+                    <span class="item-price">۹۷ تومان</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-section">
+            <div class="section-title">میلک شیک</div>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <span class="item-name">قهوه</span>
+                    <span class="item-price">۱۳۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">لوتوس</span>
+                    <span class="item-price">۱۴۲ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">مادر</span>
+                    <span class="item-price">۱۴۲ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">اوریو</span>
+                    <span class="item-price">۱۴۲ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">شکلات</span>
+                    <span class="item-price">۱۳۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">کیت کت</span>
+                    <span class="item-price">۱۴۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">توت فرنگی</span>
+                    <span class="item-price">۱۳۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">نوتلا</span>
+                    <span class="item-price">۱۴۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">نوتلا موز</span>
+                    <span class="item-price">۱۵۲ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">موز شکلات</span>
+                    <span class="item-price">۱۴۲ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">سن مارکو</span>
+                    <span class="item-price">۲۱۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">بادام زمینی</span>
+                    <span class="item-price">۱۴۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">بادام زمینی موز</span>
+                    <span class="item-price">۱۵۲ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">بادام زمینی فندق</span>
+                    <span class="item-price">۱۴۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">بادام زمینی پسته</span>
+                    <span class="item-price">۱۴۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">بادام زمینی شکلات</span>
+                    <span class="item-price">۱۵۲ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">نارگیل</span>
+                    <span class="item-price">۱۵۲ تومان</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-section">
+            <div class="section-title">بار گرم</div>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <span class="item-name">چاکلت پینات</span>
+                    <span class="item-price">۱۱۵ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">شیر عسل دارچین</span>
+                    <span class="item-price">۸۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">هات چاکلت</span>
+                    <span class="item-price">۹۲ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">وایت چاکلت</span>
+                    <span class="item-price">۹۲ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">دارک چاکلت</span>
+                    <span class="item-price">۹۵ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">پینگ چاکلت</span>
+                    <span class="item-price">۱۰۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">شیر نوتلا</span>
+                    <span class="item-price">۱۰۲ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">شیر کاکائو</span>
+                    <span class="item-price">۸۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">ماسالا</span>
+                    <span class="item-price">۹۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">ترک پسته</span>
+                    <span class="item-price">۱۳۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">ترک هل و زعفران</span>
+                    <span class="item-price">۱۳۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">شیر کرمر</span>
+                    <span class="item-price">۷۰ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">ایل ساندر</span>
+                    <span class="item-price">۷۰ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">چای ماچا</span>
+                    <span class="item-price">۸۷ تومان</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-section">
+            <div class="section-title">موکتل</div>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <span class="item-name">هندو</span>
+                    <span class="item-price">۹۲ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">لمونات</span>
+                    <span class="item-price">۸۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">وایت زامپ</span>
+                    <span class="item-price">۱۳۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">باوهاوایی</span>
+                    <span class="item-price">۱۱۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">کاپریتا</span>
+                    <span class="item-price">۱۰۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">بلو پرایز (اناناس،آبلیمو،توت فرنگی)</span>
+                    <span class="item-price">۱۳۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">بزرگال (دم نوش، لیمو،اناناس)</span>
+                    <span class="item-price">۱۴۳ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">رز بری</span>
+                    <span class="item-price">۱۰۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">سیب و دارچین</span>
+                    <span class="item-price">۱۰۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">جنجربو لایمز</span>
+                    <span class="item-price">۹۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">ردکوین</span>
+                    <span class="item-price">۹۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">بلک رست</span>
+                    <span class="item-price">۱۳۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">جنجربو منگو</span>
+                    <span class="item-price">۱۰۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">رینبو</span>
+                    <span class="item-price">۱۳۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">پیناکولادا</span>
+                    <span class="item-price">۱۳۷ تومان</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-section">
+            <div class="section-title">بستنی</div>
+            <div class="subsection">
+                <div class="subsection-title">نبات دوش:</div>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <span class="item-name">الف</span>
+                        <span class="item-price">۱۳۷ تومان</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">هل و زعفران</span>
+                        <span class="item-price">۱۱۷ تومان</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">لیمو زعفران</span>
+                        <span class="item-price">۱۱۷ تومان</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">آرامش</span>
+                        <span class="item-price">۱۰۷ تومان</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">بهمهنک و بهار نارنج</span>
+                        <span class="item-price">۱۰۷ تومان</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">خیار سنگبون</span>
+                        <span class="item-price">۹۷ تومان</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">کاسنی شاطره</span>
+                        <span class="item-price">۹۷ تومان</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="subsection">
+                <div class="subsection-title">بابیلنی:</div>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <span class="item-name">شکلات</span>
+                        <span class="item-price">۱۱۰ تومان</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">آبله</span>
+                        <span class="item-price">۱۱۰ تومان</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">توت فرنگی</span>
+                        <span class="item-price">۱۱۰ تومان</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="subsection">
+                <div class="subsection-title">رستری:</div>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <span class="item-name">دان عربیکا</span>
+                        <span class="item-price">۷۰/۳۰ تومان</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">روبوستا</span>
+                        <span class="item-price">۵۰/۵۰ تومان</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="subsection">
+                <div class="subsection-title">پیستنی:</div>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <span class="item-name">شکلات</span>
+                        <span class="item-price">- تومان</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">وانیل</span>
+                        <span class="item-price">- تومان</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">توت فرنگی</span>
+                        <span class="item-price">- تومان</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-section">
+            <div class="section-title">بر پایه اسپرسو</div>
+            <div class="subsection">
+                <div class="subsection-title">سینگل:</div>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <span class="item-name">سینگل</span>
+                        <span class="item-price">۵۰-۴۰ تومان</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">دبل</span>
+                        <span class="item-price">۶۵-۵۰ تومان</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">لته</span>
+                        <span class="item-price">۱۰۷ تومان</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">کاپوچینو</span>
+                        <span class="item-price">۹۷ تومان</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">موکا</span>
+                        <span class="item-price">۱۰۳ تومان</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">کارامل ماکانو</span>
+                        <span class="item-price">۱۰۳ تومان</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">فندق ماکانو</span>
+                        <span class="item-price">۱۱۷ تومان</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">کوکونات ماکانو</span>
+                        <span class="item-price">۱۳۷ تومان</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">کورنادو</span>
+                        <span class="item-price">۸۳ تومان</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">اسپرسو ماکانو</span>
+                        <span class="item-price">۷۲ تومان</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">آیریش لته</span>
+                        <span class="item-price">۱۲۳ تومان</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">کوماته</span>
+                        <span class="item-price">۷۰ تومان</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">آمریکانو</span>
+                        <span class="item-price">۸۵ تومان</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-section">
+            <div class="section-title">اسموتی</div>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <span class="item-name">توت فرنگی</span>
+                    <span class="item-price">۱۴۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">استوایی</span>
+                    <span class="item-price">۱۲۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">ردکوین</span>
+                    <span class="item-price">۱۵۹ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">آنبه</span>
+                    <span class="item-price">۱۲۳ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">اسموتی فصل</span>
+                    <span class="item-price">۸۲ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">اسموتی زنجبیل</span>
+                    <span class="item-price">۱۱۹ تومان</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-section">
+            <div class="section-title">گلاسه</div>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <span class="item-name">شکلات موز</span>
+                    <span class="item-price">۱۱۹ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">شکلات توت فرنگی</span>
+                    <span class="item-price">۱۱۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">کافه گلاسه</span>
+                    <span class="item-price">۱۱۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">نوتلا</span>
+                    <span class="item-price">۱۱۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">توت فرنگی</span>
+                    <span class="item-price">۱۰۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">پینات</span>
+                    <span class="item-price">۱۳۷ تومان</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-section">
+            <div class="section-title">دمی</div>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <span class="item-name">سایفون</span>
+                    <span class="item-price">۱۷۵ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">کمکس</span>
+                    <span class="item-price">۱۱۵ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">وی شصت</span>
+                    <span class="item-price">۱۰۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">فرانسه</span>
+                    <span class="item-price">۱۳۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">ترک</span>
+                    <span class="item-price">۹۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">یونانی</span>
+                    <span class="item-price">۱۰۷ تومان</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-section">
+            <div class="section-title">بار سرد</div>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <span class="item-name">آیس آمریکانو</span>
+                    <span class="item-price">۱۶۵-۸۵ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">آیس موکا</span>
+                    <span class="item-price">۱۲۵-۱۱۵ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">آیس لته</span>
+                    <span class="item-price">۱۲۵ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">آیس کوکونات</span>
+                    <span class="item-price">۱۳۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">آفوکاتو</span>
+                    <span class="item-price">۱۰۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">آدرنالین</span>
+                    <span class="item-price">۱۴۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">بانل موکا فرایپ</span>
+                    <span class="item-price">۱۴۳ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">آوریش آفوکاتو</span>
+                    <span class="item-price">۱۳۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">آیس وایت موکا</span>
+                    <span class="item-price">۱۳۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">آیس کارامل</span>
+                    <span class="item-price">۱۲۵ تومان</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-section">
+            <div class="section-title">افزودنی‌ها</div>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <span class="item-name">شات قهوه</span>
+                    <span class="item-price">- تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">شات سیروپ</span>
+                    <span class="item-price">- تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">شات عرقیجات</span>
+                    <span class="item-price">- تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">هیچ نمیخوام</span>
+                    <span class="item-price">- تومان</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-section">
+            <div class="section-title">پیش غذا</div>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <span class="item-name">سیب زمینی</span>
+                    <span class="item-price">۷۵ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">قارچ</span>
+                    <span class="item-price">۱۳۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">استیک</span>
+                    <span class="item-price">۸۷ تومان</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">سیب زمینی با سس چدار</span>
+                    <span class="item-price">۱۲۰ تومان</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="decoration">
+            <div class="coffee-icon">☕</div>
+        </div>
+    </div>
+
+    <script>
+        // Smooth scroll animation
+        document.querySelectorAll('.menu-item').forEach(item => {
+            item.addEventListener('click', function() {
+                this.style.transform = 'scale(0.98)';
+                setTimeout(() => {
+                    this.style.transform = '';
+                }, 200);
+            });
+        });
+    </script>
+</body>
+</html>
